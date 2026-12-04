@@ -1,7 +1,7 @@
 class Solution {
 
 public:
-    void solve(vector<int> candidates,vector<vector<int>>& result,vector<int> a,int b,int i,int target)
+    void solve(vector<int>& candidates,vector<vector<int>>& result,vector<int>& a,int b,int i,int target)
     {
         if(b>target || i==candidates.size())
         {
@@ -22,6 +22,7 @@ public:
     vector<vector<int>> combinationSum(vector<int>& candidates, int target) {
         vector<vector<int>> ans;
         vector<int> a;
+
         solve(candidates,ans,a,0,0,target);
         return ans;
     }
