@@ -112,6 +112,7 @@
 | [1748-sum-of-unique-elements](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1748-sum-of-unique-elements) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2108-find-first-palindromic-string-in-the-array) |
+| [2256-minimum-average-difference](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2256-minimum-average-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2678-number-of-senior-citizens](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2678-number-of-senior-citizens) |
@@ -288,6 +289,7 @@
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0724-find-pivot-index) |
+| [2256-minimum-average-difference](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3904-smallest-stable-index-ii) |
 ## Pigeonhole Principle
