@@ -121,6 +121,7 @@
 | [3005-count-elements-with-maximum-frequency](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3046-split-the-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3046-split-the-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3875-construct-uniform-parity-array-i](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3903-smallest-stable-index-i) |
@@ -150,6 +151,7 @@
 | [0877-stone-game](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0877-stone-game) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2119-a-number-after-a-double-reversal](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2119-a-number-after-a-double-reversal) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3870-count-commas-in-range](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3875-construct-uniform-parity-array-i) |
@@ -209,6 +211,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -253,6 +256,7 @@
 | [1221-split-a-string-in-balanced-strings](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Brainteaser
 |  |
 | ------- |
