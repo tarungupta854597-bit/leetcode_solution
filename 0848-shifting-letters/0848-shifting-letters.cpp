@@ -1,6 +1,6 @@
 class Solution {
 public:
-char shift(char a,long long x)
+inline char shift(char a,long long x)
 {
   int   h=(a+x-'a')%26;
   return h+'a';
