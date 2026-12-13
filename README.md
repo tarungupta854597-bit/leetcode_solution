@@ -49,6 +49,7 @@
 | [0709-to-lower-case](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0771-jewels-and-stones) |
 | [0806-number-of-lines-to-write-string](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0806-number-of-lines-to-write-string) |
+| [0848-shifting-letters](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0848-shifting-letters) |
 | [0856-score-of-parentheses](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1021-remove-outermost-parentheses) |
@@ -96,6 +97,7 @@
 | [0682-baseball-game](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0724-find-pivot-index) |
 | [0806-number-of-lines-to-write-string](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0806-number-of-lines-to-write-string) |
+| [0848-shifting-letters](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0848-shifting-letters) |
 | [0877-stone-game](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0877-stone-game) |
 | [0896-monotonic-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0905-sort-array-by-parity) |
@@ -297,6 +299,7 @@
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0724-find-pivot-index) |
+| [0848-shifting-letters](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0848-shifting-letters) |
 | [2256-minimum-average-difference](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3904-smallest-stable-index-ii) |
