@@ -44,6 +44,7 @@
 | [0412-fizz-buzz](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0412-fizz-buzz) |
 | [0434-number-of-segments-in-a-string](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0434-number-of-segments-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0451-sort-characters-by-frequency) |
+| [0500-keyboard-row](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0500-keyboard-row) |
 | [0520-detect-capital](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0520-detect-capital) |
 | [0680-valid-palindrome-ii](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0709-to-lower-case) |
@@ -92,6 +93,7 @@
 | [0268-missing-number](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0500-keyboard-row](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0500-keyboard-row) |
 | [0561-array-partition](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0561-array-partition) |
 | [0645-set-mismatch](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0682-baseball-game) |
@@ -171,6 +173,7 @@
 | [0389-find-the-difference](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0451-sort-characters-by-frequency) |
+| [0500-keyboard-row](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0500-keyboard-row) |
 | [0645-set-mismatch](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0645-set-mismatch) |
 | [0771-jewels-and-stones](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0771-jewels-and-stones) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0961-n-repeated-element-in-size-2n-array) |
