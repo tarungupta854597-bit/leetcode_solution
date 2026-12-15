@@ -18,6 +18,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
+| [0392-is-subsequence](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0680-valid-palindrome-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0905-sort-array-by-parity) |
@@ -41,6 +42,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0412-fizz-buzz) |
 | [0434-number-of-segments-in-a-string](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0434-number-of-segments-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0451-sort-characters-by-frequency) |
@@ -224,6 +226,7 @@
 | [0022-generate-parentheses](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0096-unique-binary-search-trees) |
+| [0392-is-subsequence](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0392-is-subsequence) |
 | [0397-integer-replacement](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0397-integer-replacement) |
 | [0877-stone-game](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0877-stone-game) |
 ## Game Theory
