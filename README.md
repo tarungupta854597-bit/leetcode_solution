@@ -146,6 +146,7 @@
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -224,6 +225,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0022-generate-parentheses) |
+| [0062-unique-paths](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0096-unique-binary-search-trees) |
 | [0392-is-subsequence](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0392-is-subsequence) |
@@ -449,4 +451,8 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0208-implement-trie-prefix-tree) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
