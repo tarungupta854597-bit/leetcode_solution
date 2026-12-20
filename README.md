@@ -83,6 +83,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [2104-sum-of-subarray-ranges](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2104-sum-of-subarray-ranges) |
 ## Array
 |  |
 | ------- |
@@ -121,6 +122,7 @@
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1748-sum-of-unique-elements](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1748-sum-of-unique-elements) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2104-sum-of-subarray-ranges) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2256-minimum-average-difference](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2295-replace-elements-in-an-array) |
@@ -479,4 +481,8 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0023-merge-k-sorted-lists) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
