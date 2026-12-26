@@ -138,6 +138,7 @@
 | [3046-split-the-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3046-split-the-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3903-smallest-stable-index-i) |
@@ -204,6 +205,7 @@
 | [3046-split-the-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3046-split-the-array) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -236,6 +238,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -310,6 +313,7 @@
 | [0412-fizz-buzz](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0682-baseball-game) |
 | [2295-replace-elements-in-an-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2295-replace-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3842-toggle-light-bulbs) |
 ## Counting Sort
 |  |
 | ------- |
