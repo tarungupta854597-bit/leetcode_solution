@@ -73,6 +73,7 @@
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -180,6 +181,7 @@
 | [3871-count-commas-in-range-ii](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -322,6 +324,7 @@
 | [0682-baseball-game](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0682-baseball-game) |
 | [2295-replace-elements-in-an-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Counting Sort
 |  |
 | ------- |
