@@ -67,6 +67,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2108-find-first-palindromic-string-in-the-array) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2678-number-of-senior-citizens](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2678-number-of-senior-citizens) |
 | [2716-minimize-string-length](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2716-minimize-string-length) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3541-find-most-frequent-vowel-and-consonant) |
@@ -131,6 +132,7 @@
 | [2104-sum-of-subarray-ranges](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2104-sum-of-subarray-ranges) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2256-minimum-average-difference](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2256-minimum-average-difference) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2295-replace-elements-in-an-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
@@ -200,6 +202,7 @@
 | [1394-find-lucky-integer-in-an-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1436-destination-city](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1436-destination-city) |
 | [1748-sum-of-unique-elements](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1748-sum-of-unique-elements) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2295-replace-elements-in-an-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2295-replace-elements-in-an-array) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2716-minimize-string-length](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2716-minimize-string-length) |
@@ -238,6 +241,7 @@
 | [1122-relative-sort-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1122-relative-sort-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/3727-maximum-alternating-sum-of-squares) |
