@@ -7,6 +7,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0021-merge-two-sorted-lists) |
 | [0023-merge-k-sorted-lists](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0023-merge-k-sorted-lists) |
 | [0142-linked-list-cycle-ii](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0148-sort-list) |
 | [0876-middle-of-the-linked-list](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Two Pointers
@@ -16,6 +17,7 @@
 | [0088-merge-sorted-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0125-valid-palindrome) |
 | [0142-linked-list-cycle-ii](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
@@ -230,6 +232,7 @@
 | ------- |
 | [0049-group-anagrams](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0268-missing-number) |
@@ -505,6 +508,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0023-merge-k-sorted-lists) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0148-sort-list](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0973-k-closest-points-to-origin) |
 ## Quickselect
@@ -516,6 +520,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
