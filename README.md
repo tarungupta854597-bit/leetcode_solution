@@ -375,6 +375,7 @@
 | [0113-path-sum-ii](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0113-path-sum-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0226-invert-binary-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -390,6 +391,7 @@
 | [0113-path-sum-ii](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0113-path-sum-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0547-number-of-provinces) |
 ## Breadth-First Search
 |  |
@@ -401,6 +403,7 @@
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0547-number-of-provinces) |
 ## Binary Tree
 |  |
@@ -418,6 +421,7 @@
 | [0113-path-sum-ii](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0113-path-sum-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0226-invert-binary-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/tarungupta854597-bit/leetcode_solution/tree/master/0701-insert-into-a-binary-search-tree) |
